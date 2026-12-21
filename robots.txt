@@ -29,3 +29,5 @@ User-agent: Bingbot
 Allow: /
 
 Sitemap: https://gangnam.hprinter.co.kr/sitemap.xml
+
+#DaumWebMasterTool:bdf5d70797ec71ad4644dfc798a84b9af11ea68679b6db9825f3c7e948be9bbb:52/+Ob5WPIdvMu1wVX31Ew==
